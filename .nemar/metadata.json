@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Internal attention study",
-  "description": "This dataset comprises EEG recordings from 20 subjects performing a sustained attention task involving mental concentration on a target stimulus. Participants received automated verbal instructions guiding them through cycles of relaxation, preparation, and 15-second concentration periods, with the entire experiment conducted with eyes closed. The dataset includes 20 repetitions of the attention task per participant and is annotated using HED (Hierarchical Event Descriptors) version 8.0.0.",
-  "methods_description": "EEG data were collected from 20 subjects during a guided attention task. Participants received four types of automated verbal instructions via speakerphone: wait, relax, get ready, and concentrate. Each trial cycle consisted of approximately 9 seconds of relaxation, 6 seconds of preparation, and 15 seconds of mental concentration on a target, repeated 20 times per subject with eyes closed throughout.",
+  "description": "EEG recordings from 20 participants performing an internal attention task with eyes closed. Participants followed automated verbal instructions to relax, get ready, and mentally concentrate on a target for roughly 15-second periods. The sequence of relax, get-ready, and concentrate phases was repeated 20 times per participant.",
+  "methods_description": "Participants sat with eyes closed and received four types of automated verbal instructions through a speakerphone: wait for the experiment to start, relax (~9 s), get ready (~6 s), and mentally concentrate on the target (~15 s). Each sequence was repeated 20 times per participant.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -20,23 +20,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
+      "term": "internal attention"
+    },
+    {
       "term": "mental concentration"
     },
     {
-      "term": "psychophysics"
-    },
-    {
-      "term": "cognitive task"
+      "term": "eyes closed"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/on002691",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on002691",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
@@ -51,8 +46,8 @@
       "relation_type": "IsDerivedFrom"
     },
     {
-      "identifier": "10.82901/nemar.on002691",
-      "identifier_type": "DOI",
+      "identifier": "https://nemar.org/dataset/on002691",
+      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -61,7 +56,7 @@
     "eeg"
   ],
   "sizes": [
-    "813.3 MB (22 files)"
+    "776 MB (22 files)"
   ],
   "formats": [
     ".gitattributes",
